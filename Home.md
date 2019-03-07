@@ -6,7 +6,7 @@ puri
 
 
 
-1. LINK-  [expense report](https://expenseriskg.herokuapp.com/)
+1. # **LINK-  [expense report](https://expenseriskg.herokuapp.com/)**
 
 
 
@@ -44,7 +44,7 @@ puri
 
 *Edit expense page
 
-https://github.com/sulochanamulpuri/expensereport/blob/master/Screen%20Shot%202019-03-06%20at%209.36.40%20PM.png
+![8](https://github.com/sulochanamulpuri/expensereport/blob/master/Screen%20Shot%202019-03-06%20at%209.36.40%20PM.png)
 
 
 ![8](https://github.com/sulochanamulpuri/expensereport/blob/master/Screen%20Shot%202019-03-06%20at%209.36.48%20PM.png)
@@ -75,16 +75,20 @@ https://github.com/sulochanamulpuri/expensereport/blob/master/Screen%20Shot%2020
 
 
 ![base](https://github.com/sulochanamulpuri/expensereport/blob/master/Screen%20Shot%202019-03-06%20at%209.39.00%20PM.png)
+***
+
 
 
 2. Deployed in ### ****Heroku . The complete documentation can be found in this link https://devcenter.heroku.com/categories/reference/.
 
-
-
-3.**Front end**- React Js
 ***
 
-  **Back end**-Firebase
+
+
+3.Front end- React Js
+
+
+ Back end-Firebase
  
 ***
 
