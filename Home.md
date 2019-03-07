@@ -6,11 +6,12 @@ puri
 
 
 
-1. # **LINK-  [expense report](https://expenseriskg.herokuapp.com/)**
+## 1. # **LINK-  [expense report](https://expenseriskg.herokuapp.com/)**
 
 
 
 
+### Youtube video link-https://youtu.be/j-2I1b3Q83A
 *  Wrote Reactjs code in Microsoft Visual Studio
 
 ![1st](https://github.com/sulochanamulpuri/expensereport/blob/master/Screen%20Shot%202019-03-06%20at%209.33.20%20PM.png)
@@ -85,10 +86,10 @@ puri
 
 
 
-3.Front end- React Js
+3.* Front end- React Js
 
 
- Back end-Firebase
+*  Back end-Firebase
  
 
 
